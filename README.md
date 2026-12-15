@@ -1,16 +1,41 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Shraddha 👋</h1>
 
-<!--
-**shraddha-05nar/shraddha-05nar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+Computer Science | AI & Machine Learning | Software Development
+</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://shraddhanarvekar.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge"/>
+  </a>
+  <img src="https://img.shields.io/badge/Location-Germany-555555?style=for-the-badge"/>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About Me
+
+M.Sc. Computer Science student at RPTU Kaiserslautern,
+Germany, interested in Artificial Intelligence, Machine
+Learning, and Software Engineering.
+
+## Featured Projects
+
+- MeinKorb — AI-powered receipt recognition
+- Handwritten Digit Recognition — Deep Learning
+- Pink Hour — Web Development
+
+## Technical Skills
+
+- Python, JavaScript, SQL
+- Machine Learning & Deep Learning
+- React, FastAPI
+- Git, GitHub
+
+---
+
+## Currently Learning
+
+- Generative AI
+- Machine Learning
+- Complex Systems
