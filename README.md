@@ -1,12 +1,25 @@
-<h1 align="center">Hi, I'm Shraddha Narvekar</h1>
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:C4B5FD,50:A78BFA,100:7C3AED&amp;height=205&amp;section=header&amp;text=Shraddha%20Narvekar&amp;fontSize=42&amp;fontColor=FFFFFF&amp;fontAlignY=40&amp;animation=fadeIn" alt="Shraddha Narvekar — lavender animated header" />
+</p>
+
 <h3 align="center">M.Sc. Computer Science · Applied AI & Machine Learning · Software Engineering</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=21&amp;duration=3200&amp;pause=1600&amp;color=9673D0&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=42&amp;lines=Applied+AI+%26+Machine+Learning;Generative+AI+%7C+RAG+%7C+Computer+Vision;Building+reliable+full-stack+applications;M.Sc.+Computer+Science+%40+RPTU" alt="Applied AI, Machine Learning, Generative AI, RAG, Computer Vision and Full-Stack Development" />
+</p>
 <p align="center">
   RPTU Kaiserslautern-Landau, Germany<br>
   Building intelligent, reliable applications with research-driven AI, Python, and modern web technologies.
 </p>
+
 <p align="center">
-  <a href="https://shraddhanarvekar.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/View%20my%20portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"></a>
-  <a href="https://github.com/shraddha-05nar?tab=repositories"><img alt="GitHub repositories" src="https://img.shields.io/badge/Explore%20my%20code-24292F?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://shraddhanarvekar.vercel.app/">
+    <img alt="View portfolio" src="https://img.shields.io/badge/View%20Portfolio-8B5CF6?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" />
+  </a>
+  <a href="https://github.com/shraddha-05nar?tab=repositories">
+    <img alt="Explore GitHub repositories" src="https://img.shields.io/badge/Explore%20My%20Code-7253B3?style=for-the-badge&amp;logo=github&amp;logoColor=white" />
+  </a>
+  <img alt="Open to Werkstudent and internship opportunities" src="https://img.shields.io/badge/Open%20to-Working%20Student%20%2F%20Internships-A78BFA?style=for-the-badge&amp;labelColor=6D4BA8" />
 </p>
 
 ## About me
@@ -31,6 +44,15 @@ I'm particularly interested in **applied AI, generative AI, machine learning, fu
 - Designed a scientific-conflict evaluation with annotated gold labels and six conflict categories, comparing zero-shot and structured prompting. Extended the project with chunking, vector retrieval and citation validation.
 
 ## Technical skills
+
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-8B5CF6?style=flat-square&amp;logo=python&amp;logoColor=white" />
+  <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-A78BFA?style=flat-square&amp;logo=tensorflow&amp;logoColor=white" />
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-8B5CF6?style=flat-square&amp;logo=fastapi&amp;logoColor=white" />
+  <img alt="React" src="https://img.shields.io/badge/React-A78BFA?style=flat-square&amp;logo=react&amp;logoColor=white" />
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-8B5CF6?style=flat-square&amp;logo=postgresql&amp;logoColor=white" />
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-A78BFA?style=flat-square&amp;logo=docker&amp;logoColor=white" />
+</p>
 
 | Area | Skills |
 | :--- | :--- |
@@ -63,3 +85,6 @@ Worked on machine learning projects, including handwritten-digit recognition, co
 <p align="center"><strong>Interested in collaborating or discussing an opportunity?</strong><br>
 <a href="https://shraddhanarvekar.vercel.app/">Explore my portfolio and get in touch.</a></p>
 
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:7C3AED,50:A78BFA,100:C4B5FD&amp;height=115&amp;section=footer" alt="" />
+</p>
